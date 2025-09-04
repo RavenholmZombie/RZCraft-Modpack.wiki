@@ -1,0 +1,209 @@
+# RZCraft Modlist
+## As of version 1.2
+
+***
+- [Ad Astra](https://modrinth.com/mod/3ufwT9JF) [1\.15\.19] by Alex Nijjar
+- [Ad Astra: Giselle Addon](https://modrinth.com/mod/XQDxCBVw) [6\.18] by gisellevonbingen
+- [AlmostUnified](https://modrinth.com/mod/sdaSaQEz) [1\.20\.1\-0\.10\.1] by Almost Reliable
+- [AmbientSounds](https://modrinth.com/mod/ambientsounds) [6\.1\.11] by CreativeMD
+- [Amendments](https://modrinth.com/mod/6iTJugQR) [1\.20\-1\.2\.19] by MehVahdJukaar
+- Animal Feeding Trough [1\.1\.0\+1\.20\.1\-forge] by Slexom
+- [Architectury](https://modrinth.com/mod/lhGA9TYQ) [9\.2\.14] by shedaniel
+- [Artifacts](https://modrinth.com/mod/P0Mu4wcQ) [9\.5\.16] by ochotonida
+- [Athena](https://www.curseforge.com/minecraft/mc-mods/athena) [3\.1\.2] by ThatGravyBoat
+- [Automobility](https://modrinth.com/mod/rqIsPf9F) [0\.4\.2\+1\.20\.1\-forge] by FoundationGames
+- [BaguetteLib](https://modrinth.com/mod/OfKzpbRU) [1\.0\.0] by Leclowndu93150
+- [Balm](https://modrinth.com/mod/MBAkmtvl) [7\.3\.33] by BlayTheNinth
+- [Better Animations Collection](https://github.com/Fuzss/betteranimationscollection) [8\.0\.0] by KodaichiZero, Fuzs
+- [Better Ping Display](https://modrinth.com/mod/ZvaHbwoZ) [1\.1] by Quintinity
+- [Botarium](https://modrinth.com/mod/2u6LRnMa) [2\.3\.4] by CodexAdrian
+- [Build Guide](https://modrinth.com/mod/XwBDibES) [0\.4\.6] by brentmaas
+- [Cable Facades](https://modrinth.com/mod/twipgzWx) [1\.3\.2] by Leclowndu93150, Thepigcat76, SuperMartijn642, Heather White
+- [Chat Impressive Animation](https://github.com/Wulian233/Chat-Impressive-Animation/) [1\.4\.0\+mc1\.20\.4] by Wulian233, TexTrue
+- [ChatNotify](https://modrinth.com/mod/Iudurxl8) [2\.5\.1\+1\.20\.1] by NotRyken
+- [Chipped](https://modrinth.com/mod/chipped) [3\.0\.7] by Alex Nijjar, Grimbop, Kekie6, ThatGravyBoat
+- [Clockwork: Create x Valkyrien Skies](https://modrinth.com/mod/84USeAvk) [1\.20\.1\-0\.1\.16\-forge\-b3b22e39fe]
+- [Cloth Config v10 API](https://modrinth.com/mod/9s6osm5g) [11\.1\.136] by shedaniel
+- [Clumps](https://modrinth.com/mod/Wnxd13zP) [12\.0\.0\.4] by Jaredlll08
+- [Collective](https://modrinth.com/mod/e0M1UDsY) [8\.3] by Rick South
+- [Configured](https://www.curseforge.com/projects/457570) [2\.2\.3] by MrCrayfish
+- [CookingForBlockheads](https://modrinth.com/mod/vJnhuDde) [16\.0\.13] by BlayTheNinth
+- [Corn Delight](https://modrinth.com/mod/uxLAKWU8) [1\.0\.3\-1\.20\.1] by MCMOD Modding Group
+- [CoroUtil](https://modrinth.com/mod/rLLJ1OZM) [1\.20\.1\-1\.3\.7] by Corosus
+- [Corpse](https://modrinth.com/mod/WrpuIfhw) [1\.20\.1\-1\.0\.21] by Max Henkel
+- [CraftTweaker](https://modrinth.com/mod/Xg35A4rS) [14\.0\.57] by Jaredlll08, Kindlich, StanHebben and TheSilkMiner
+- [Create](https://modrinth.com/mod/LNytGWDc) [0\.5\.1\.j] by simibubi
+- [Create : Encased](https://modrinth.com/mod/hSSqdyU1) [1\.20\.1\-1\.6\.2] by iglee42
+- [Create Big Cannons](https://modrinth.com/mod/GWp4jCJj) [5\.8\.2] by rbasamoyai
+- [Create Bitterballen](https://modrinth.com/mod/16DuAG4k) [0\.0\.80] by Pyzpre, VoidMage
+- [Create Cafe](https://modrinth.com/mod/O3hKBfwC) [1\.2\.4\-1\.20\.1] by 1mphuls3
+- [Create Confectionery](https://www.curseforge.com/projects/531834) [1\.1\.0] by Furti\_Two
+- [Create Crafts & Additions](https://www.curseforge.com/projects/439890) [1\.20\.1\-1\.2\.3] by MRH0
+- [Create Deco](https://modrinth.com/mod/sMvUb4Rb) [2\.0\.1\-1\.20\.1\-forge] by Kayla, Talrey
+- [Create Enchantment Industry](https://modrinth.com/mod/JWGBpFUP) [1\.2\.9\.c] by MarbleGateKeeper & LimonBlaze
+- [Create Goggles](https://modrinth.com/mod/L1RT5SJc) [0\.5\.5\.g] by Robocraft999
+- [Create Mechanical Chicken](https://www.curseforge.com/projects/1107296) [1\.20\.1\-1\.1\.2\.h\-48] by oierbravo
+- [Create Ore Excavation](https://modrinth.com/mod/ResbpANg) [1\.4\.3] by tom5454
+- [Create Sifter](https://modrinth.com/mod/r018adCw) [1\.20\.1\-1\.8\.1\.e\-22]
+- [Create Slice & Dice](https://modrinth.com/mod/GmjmRQ0A) [3\.2\.0] by possible\_triangle
+- [Create Ultimine](https://modrinth.com/mod/vUE54e5E) [1\.1\.1] by ChAoS\-UnItY
+- [Create Utilities](https://modrinth.com/mod/PRHeWeBs) [0\.3\.0\+1\.20\.1] by Duquee\_
+- [Create cobblestone](https://modrinth.com/mod/ihpnEd80) [1\.4\.3\+forge\-1\.20\.1\-87] by MrStickyPiston
+- [Create: Bells & Whistles](https://modrinth.com/mod/gJ5afkVv) [0\.4\.3\-1\.20\.x] by Alexander Weimer
+- [Create: Central Kitchen](https://modrinth.com/mod/btq68HMO) [1\.3\.12] by LimonBlaze, MarbleGate and Etherwood
+- [Create: Connected](https://github.com/hlysine/create_connected) [0\.9\.4\-mc1\.20\.1] by Lysine
+- [Create: Copycats\+](https://modrinth.com/mod/UT2M39wf) [1\.20\.1\-1\.2\.6] by Lysine, Bennyboy1695, Redcat\_XVIII
+- [Create: Design n' Decor](https://www.curseforge.com/projects/923238) [0\.3\.0] by DrMangoTea, Milky, Luna, Pepa, Spydnel
+- [Create: Dreams & Desires](https://modrinth.com/mod/JmybsfWs) [0\.2c\.PREBETA] by LopyLuna
+- [Create: Estrogen](https://modrinth.com/mod/HhIJW8n1) [4\.2\.7\+1\.20\.1\-forge] by Mayaqq
+- [Create: Food](https://modrinth.com/mod/4HnO3el1) [1\.1\.9\-forge] by average\_anime
+- [Create: Framed](https://modrinth.com/mod/15fFZ3f4) [1\.4\.1] by DakotaPride
+- [Create: Garnished](https://modrinth.com/mod/6e2SlzR4) [1\.7\.2\+1\.20\.1] by DakotaPride
+- [Create: Interactive](https://modrinth.com/mod/MyfCcqiE) [1\.1\.1\-beta\.4\_1\.20\.1\-forge]
+- [Create: Interiors](https://modrinth.com/mod/r4Knci2k) [0\.5\.3\+forge\-mc1\.20\.1] by sudolev
+- [Create: New Age](https://modrinth.com/mod/FTeXqI9v) [1\.1\.2] by Antarctic Gardens
+- Create: Numismatics [1\.0\.11\+forge\-mc1\.20\.1] by IThundxr, Violet, Pink, Slimeist, Razziel
+- [Create: Propulsion](https://modrinth.com/mod/fmudhH0S) [0\.2\.1] by Sergey Feduk
+- [Create: Radars](https://modrinth.com/mod/BLu2Yqfq) [0\.1] by HappySG, CeoOfGoogle, Ray\(furuochen\)
+- [Create: Sound of Steam](https://modrinth.com/mod/yGttHo06) [0\.5] by FinchyMcFinch
+- [Create: Steam 'n' Rails](https://modrinth.com/mod/ZzjhlDgM) [1\.6\.3\+forge\-mc1\.20\.1] by The Railways Team
+- [Create: The Factory Must Grow](https://modrinth.com/mod/USgVjXsk) [0\.8\.0b] by DrMangoTea, Pepa, Milky, Luna
+- [Create: Trimmed](https://modrinth.com/mod/zvaHXgQz) [1\.0\.0] by TorNato
+- [Create: Tweaked Controllers](https://modrinth.com/mod/H6bJ8Ju4) [1\.20\.1\-1\.2\.4] by getItemFromBlock
+- [Create: Vintage Improvements](https://modrinth.com/mod/S27aYArf) [1\.20\.1\-0\.1\.3\.4] by Negodya1
+- [CreateArmory](https://modrinth.com/mod/MIxwm5GN) [0\.5] by dcchill
+- [CreateSweetsAndTreets](https://modrinth.com/mod/FS7yzdnX) [1\.0\.0] by Bl4zer
+- [CreateTweaker](https://modrinth.com/mod/vEila6nl) [4\.0\.15] by Jaredlll08
+- [CreativeCore](https://modrinth.com/mod/creativecore) [2\.12\.32] by CreativeMD
+- [Cucumber Library](https://modrinth.com/mod/Rw1NrDzF) [7\.0\.15] by BlakeBr0
+- [Cupboard utilities](https://www.curseforge.com/projects/326652) [1\.20\.1\-2\.7] by Someaddon
+- [Curios API](https://modrinth.com/mod/vvuO3ImH) [5\.14\.1\+1\.20\.1] by C4
+- [Default Options](https://modrinth.com/mod/WEg59z5b) [18\.0\.3] by BlayTheNinth
+- [Detected setBlock Be Gone](https://github.com/CapezOnMyBack/DSBG) [1\.0\-1\.20\.1] by CapezOnMyBack
+- [Diagonal Fences](https://github.com/Fuzss/diagonalfences) [8\.1\.5] by Fuzs, XFactHD
+- [Diagonal Walls](https://github.com/Fuzss/diagonalwalls) [8\.0\.4] by Fuzs, XFactHD
+- [Diagonal Windows](https://github.com/Fuzss/diagonalwindows) [8\.1\.5] by Fuzs, XFactHD
+- [Dramatic Doors](https://modrinth.com/mod/aQ7h7gal) [1\.20\.1\-3\.2\.9\_1] by FizzWare
+- [Drippy Loading Screen](https://modrinth.com/mod/v3CYg2V9) [3\.0\.12] by Keksuccino
+- [Echo Chest](https://modrinth.com/mod/m3pkVbY8) [8\.0\.0] by Fuzs
+- [Embeddium](https://modrinth.com/mod/sk9rgfiA) [0\.3\.31\+mc1\.20\.1] by embeddedt
+- [Embeddium Extra](https://modrinth.com/mod/oY2B1pjg) [0\.5\.4\.4\+mc1\.20\.1\-build\.131] by dima\_dencep, FlashyReese
+- [Emojiful](https://www.curseforge.com/projects/284324) [4\.2\.0] by HRZN
+- [Emotecraft](https://www.curseforge.com/projects/403422) [2\.2\.7\-b\.build\.50] by KosmX
+- [End's Delight](https://modrinth.com/mod/yHN0njMr) [1\.0\.1] by FoggyHillside
+- [Expanding Technologies](https://modrinth.com/mod/BU2uaPfJ) [1\.0\.2] by curryducker, Lars\_Mans
+- [Explosive Enhancement](https://www.curseforge.com/projects/1036246) [1\.1\.0] by Xylonity
+- Exposure [1\.7\.16] by mortuusars
+- [Extended Cogwheels](https://modrinth.com/mod/qO4lsa4Y) [2\.1\.1\-1\.20\.1\-0\.5\.1\.f\-forge] by Rabbitminers
+- ExtraSoundsNext [1\.4] by Arbor, stashymane
+- [FTB Chunks](https://www.curseforge.com/projects/314906) [2001\.3\.6] by FTB Team
+- FTB Essentials [2001\.2\.3] by FTB Team
+- FTB Library [2001\.2\.10] by FTB Team
+- [FTB Teams](https://www.curseforge.com/projects/404468) [2001\.3\.1] by FTB Team
+- [FTB Ultimine](https://www.curseforge.com/projects/386134) [2001\.1\.6] by FTB Team
+- [FancyMenu](https://modrinth.com/mod/Wq5SjeWM) [3\.6\.4] by Keksuccino
+- [Farmer's Delight](https://modrinth.com/mod/R2OftAxM) [1\.20\.1\-1\.2\.4] by vectorwing
+- [Farsight mod](https://www.curseforge.com/projects/495693) [1\.20\.1\-3\.7] by Love, Cheese and small house plants
+- [Fast IP Ping](https://modrinth.com/mod/9mtu0sUO) [1\.0\.7] by Fallen\_Breath
+- [FastBoot](https://modrinth.com/mod/nRL5uFe0) [1\.2] by dnlayu
+- Ferrite Core [6\.0\.1] by malte0811
+- [Framework](https://www.curseforge.com/projects/549225) [0\.7\.15] by MrCrayfish
+- [GeckoLib 4](https://modrinth.com/mod/8BmcQJ2H) [4\.7\.3] by Gecko, Eliot, AzureDoom, DerToaster, Tslat, Witixin
+- [GeckoLibIrisCompat](https://modrinth.com/mod/TbriQCWD) [1\.0\.0] by ElocinDev
+- [Guard Villagers](https://www.curseforge.com/minecraft/mc-mods/guard-villagers) [1\.20\.1\-1\.6\.11] by TallestEgg, HadeZ/SadNya69 for the textures\.
+- [Immersive Melodies](https://modrinth.com/mod/TaSmHw8V) [0\.5\.1\+1\.20\.1] by Luke100000
+- [ImmersiveUI](https://modrinth.com/mod/9wv7LuMc) [0\.3\.0] by OctoStudios
+- [Iron Furnaces](https://modrinth.com/mod/yPlaLxD1) [4\.1\.6] by Qelifern \(pizzaatime\), XenoMustache
+- [Iron Jetpacks](https://modrinth.com/mod/DWIEOniQ) [7\.0\.9] by BlakeBr0
+- [Jade](https://minecraft.curseforge.com/projects/jade) [11\.13\.1\+forge] by Snownee
+- [Jade Addons](https://www.curseforge.com/minecraft/mc-mods/jade-addons) [5\.2\.2] by Snownee
+- [Jade\-VS](https://github.com/LiterMC/Jade-VS) [1\.1\.0] by zyxkad
+- [Just Enough Items](https://modrinth.com/mod/u6dRKJwZ) [15\.20\.0\.112] by mezz
+- [Konkrete](https://modrinth.com/mod/J81TRJWm) [1\.8\.0] by Keksuccino
+- [Kotlin for Forge](https://modrinth.com/mod/ordsPcFz) [hmeyC41q]
+- [LavaChickenMusicDisc](https://www.curseforge.com/projects/1294648) [1\.0\.0] by Leclowndu93150
+- [Lexiconfig](https://modrinth.com/mod/D157Rgyf) [1\.4\.18\-1] by CodinGlitch
+- [Lightman's Currency](https://modrinth.com/mod/wvMc8AJt) [1\.20\.1\-2\.2\.6\.3a] by Lightman314
+- [Lightman's Currency Tech](https://modrinth.com/mod/US8EsYXT) [1\.20\.1\-0\.2\.2\.4] by Lightman314
+- [Little Contraptions](https://www.curseforge.com/projects/594563) [1\.20\.1\.2] by EDToaster
+- [Little Logistics](https://www.curseforge.com/projects/570050) [1\.20\.1\.2] by Murad Akhundov and EDToaster
+- [Log Begone](https://modrinth.com/mod/9ON3zv6e) [1\.0\.8] by AzureDoomC, Bravarly
+- Longer Chat History [1\.3] by Golem
+- [Macaw's Paintings](https://modrinth.com/mod/okE6QVAY) [1\.0\.5] by Art made by Peachy, coded by Sketch Macaw
+- [Macaw's Windows](https://modrinth.com/mod/C7I0BCni) [2\.4\.0] by Sketch Macaw & Peachy Macaw
+- [Magnum Torch](https://modrinth.com/mod/jorDmSKv) [8\.0\.2] by Fuzs
+- [McJtyLib](https://modrinth.com/mod/1Zu0uTEE) [1\.20\-8\.0\.7] by McJty
+- [Melody](https://modrinth.com/mod/CVT4pFB2) [1\.0\.2] by Keksuccino
+- [Memory Leak Fix](https://modrinth.com/mod/NRjRiSSD) [1\.1\.5] by FX \- PR0CESS
+- [Mighty Mail](https://www.curseforge.com/projects/902986) [1\.1\.4] by MrCrayfish
+- [Miner's Delight](https://modrinth.com/mod/qMxbM4BQ) [1\.20\.1\-1\.2\.3] by Sammy;
+- [ModernFix](https://modrinth.com/mod/modernfix) [5\.24\.3\+mc1\.20\.1] by embeddedt
+- Moonlight Library [1\.20\-2\.14\.13] by MehVahdJukaar
+- [Mouse Tweaks](https://minecraft.curseforge.com/projects/mouse-tweaks) [2\.25\.1] by Ivan Molodetskikh \(YaLTeR\)
+- [Mysterious Mountain Lib](https://modrinth.com/mod/ntMyNH8c) [1\.4\.5\-1\.20\.1] by Syameimaru Zheng
+- [Necronomicon](https://modrinth.com/mod/P1Kv5EAO) [1\.6\.0] by ElocinDev
+- [Nether's Delight](https://modrinth.com/mod/Vv0RM7WN) [1\.20\.1\-4\.0] by Umpaz, SoyTutta
+- [Noisium](https://github.com/Steveplays28/noisium) [2\.3\.0\+mc1\.20\-1\.20\.1] by Steveplays28
+- [Not Enough Crashes](https://modrinth.com/mod/yM94ont6) [4\.4\.9\+1\.20\.1] by Fudge
+- [NotEnoughAnimations](https://modrinth.com/mod/MPCX6s5C) [1\.10\.1] by tr7zw
+- [OctoLib](https://modrinth.com/mod/RH2KUdKJ) [0\.5\.0\.1] by OctoStudios
+- [Oculus](https://modrinth.com/mod/GchcoXML) [1\.8\.0] by NanoLive, dima\_dencep, coderbot, IMS212, Justsnoopy30, FoundationGames
+- Pack Gate [1\.0\.0] by RavenholmZombie
+- [Paladin's Furniture](https://modrinth.com/mod/SISz7Qd3) [1\.4\.2] by UnlikePaladin
+- [Patchful](https://www.curseforge.com/projects/1184910) [1\.0\.0] by Jake\_Evans, Gaz492, ErrorMikey, Desht\_08, UnRealDinnerbone
+- [Patchouli](https://modrinth.com/mod/nU0bVIaL) [1\.20\.1\-84\.1\-FORGE] by Vazkii
+- [Planets\+](https://modrinth.com/mod/NfrID7Y9) [0\.7\.5] by DeadbushCarrot: Owner/Dev
+- [Player Animator](https://modrinth.com/mod/gedNE4y2) [1\.0\.2\-rc1\+1\.20] by KosmX
+- [Point Blank](https://modrinth.com/mod/og4KPYmA) [1\.9\.6] by Victor Matskiv Jr, Victor Matskiv
+- [PointBlank: Recipe gunpacks](https://modrinth.com/mod/dnFDmCeB) [0\.7\.0] by Samiker
+- [PolyLib](https://www.curseforge.com/projects/576589) [2000\.0\.3\-build\.143] by CreeperHost
+- [Polymorph](https://modrinth.com/mod/tagwiZkJ) [0\.49\.10\+1\.20\.1] by Illusive Soulworks
+- [Powah](https://modrinth.com/mod/KZO4S4DO) [5\.0\.11] by owmii,Technici4n
+- [Puzzles Lib](https://github.com/Fuzss/puzzleslib) [8\.1\.32] by Fuzs
+- [RFToolsBase](https://modrinth.com/mod/hIO8IsD8) [1\.20\-5\.0\.6] by McJty
+- [RSInfinityBooster](https://modrinth.com/mod/Sjzdj2cy) [1\.20\.1\-1\.0\+41]
+- [Refined Cooking](https://modrinth.com/mod/AOuwe9He) [4\.0\.0] by ItsSebastrn
+- [Refined Polymorphism](https://modrinth.com/mod/HwPAr6Pu) [0\.1\.1\-1\.20\.1] by 90
+- [Refined Storage](https://refinedmods.com/refined-storage) [1\.12\.4] by Refined Mods
+- [Refined Storage Addons](https://modrinth.com/mod/Z4Z5ccuT) [0\.10\.0] by Refined Mods
+- Resourceful Lib [2\.1\.29] by ThatGravyBoat, Epic\_Oreo
+- [Resourcefulconfig](https://modrinth.com/mod/M1953qlQ) [2\.1\.3]
+- [Ritchie's Projectile Library](https://modrinth.com/mod/B3pb093D) [2\.1\.0] by rbasamoyai
+- [Rustic Delight](https://modrinth.com/mod/foa4fGIH) [1\.4\.1] by PhantomWing
+- [Seamless Loading Screen](https://modrinth.com/mod/TyTPFOiF) [2\.0\.3\+1\.20\.1] by Minenash
+- [Sebastrn Lib](https://modrinth.com/mod/a9K5upFZ) [4\.0\.0] by ItsSebastrn
+- [Simple Clouds](https://modrinth.com/mod/LtZfKhel) [0\.7\.2\+1\.20\.1\-forge] by nonamecrackers2
+- [Simple Radio](https://modrinth.com/mod/S7b8mMXS) [3\.4\.6] by CodinGlitch
+- [Simple Voice Chat](https://modrinth.com/mod/9eGKb6K1) [1\.20\.1\-2\.5\.36] by Max Henkel
+- [Smooth Boot \(Reloaded\)](https://modrinth.com/mod/z53V2L4P) [0\.0\.4] by AbdElAziz
+- [Sodium Dynamic Lights](https://modrinth.com/mod/PxQSWIcD) [1\.0\.9] by toni, LambdAurora
+- [Sodium Extras](https://modrinth.com/mod/vqqx0QiE) [1\.0\.6] by toni
+- [Sodium Options API](https://github.com/txnimc/SodiumOptionsAPI/) [1\.0\.10] by toni
+- [Some Assembly Required](https://modrinth.com/mod/jZi8ogTA) [1\.20\.1\-4\.2\.0] by ochotonida
+- [Sophisticated Backpacks](https://www.curseforge.com/projects/422301) [3\.23\.23\.1285] by P3pp3rF1y, Ridanisaurus
+- [Sophisticated Core](https://modrinth.com/mod/nmoqTijg) [1\.2\.75\.1033] by P3pp3rF1y
+- [Storage Drawers](https://www.curseforge.com/projects/223852) [12\.9\.14] by Texelsaur
+- [Straw Statues](https://modrinth.com/mod/2fltysAl) [8\.0\.3] by Fuzs
+- [SuperMartijn642's Config Library](https://modrinth.com/mod/LN9BxssP) [1\.1\.8] by SuperMartijn642
+- [SuperMartijn642's Core Lib](https://modrinth.com/mod/rOUBggPv) [1\.1\.18] by SuperMartijn642
+- [Supplementaries](https://modrinth.com/mod/fFEIiSDQ) [1\.20\-3\.1\.18] by MehVahdJukaar, Plantkillable
+- [ThreatenGL](https://modrinth.com/mod/threatengl) [2\.0\.4\-release\.9] by Richy Z\.
+- [Timm](https://modrinth.com/mod/EgBj3Bnf) [1\.0\.0\-Forge] by CrawKatt, Pardys
+- [TrafficCraft](https://modrinth.com/mod/Y1PXWvWn) [1\.20\.1\-1\.1\.3] by MrJulsen
+- [Trash Cans](https://modrinth.com/mod/4QrnfueM) [1\.0\.18b] by SuperMartijn642
+- [Tree Harvester](https://modrinth.com/mod/abooMhox) [9\.1] by Rick South
+- [VS Eureka Mod](https://modrinth.com/mod/EO8aSHxh) [1\.5\.1\-beta\.3]
+- [Valkyrien Relogs](https://modrinth.com/mod/8zXPcyAo) [0\.3\.0\-forge] by Acrogenous
+- [Valkyrien Skies 2](https://modrinth.com/mod/V5ujR2yw) [2\.3\.0\-beta\.9]
+- [Visuality: Reforged](https://modrinth.com/mod/z13R7Et1) [2\.0\.2] by LimonBlaze
+- [Wallpapers](https://modrinth.com/mod/JsJ52MHU) [1\.7a\-1\.20\.1] by Im\_Maker
+- [WaterFrames](https://modrinth.com/mod/eBzFuVTM) [2\.1\.15] by SrRapero720
+- [WaterMedia](https://modrinth.com/mod/G922NeHS) [2\.1\.30] by SrRapero720, Goedix
+- [WaveyCapes](https://modrinth.com/mod/wavey-capes) [1\.6\.1\.1] by tr7zw
+- [What Are They Up To](https://modrinth.com/mod/AtB5mHky) [1\.20\.1\-1\.2\.3] by Corosus
+- [WorldEdit](https://www.curseforge.com/projects/225608) [7\.2\.15\+6463\-5ca4dff] by EngineHub
+- [XL Packets](https://www.curseforge.com/projects/391640) [1\.18\.2\-2\.1] by Tfarecnim
+- [XNet](https://modrinth.com/mod/iu1jkWqa) [1\.20\-6\.1\.6] by McJty
+- \[Let's Do\] Vinery [1\.4\.39] by Jason13Official, Satisfy
+- [corpsecurioscompat](https://modrinth.com/mod/pJGcKPh1) [3\.0\.2]
+- [create: things and misc](https://modrinth.com/mod/uWrs8XlB) [1\.0\.0] by To0pa, Unusual Squad, MCreator
