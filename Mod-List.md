@@ -1,5 +1,5 @@
 # RZCraft Modlist
-## As of version 1.2
+## As of version 1.2.1
 
 ***
 - [Ad Astra](https://modrinth.com/mod/3ufwT9JF) [1\.15\.19] by Alex Nijjar
@@ -27,6 +27,7 @@
 - [Clumps](https://modrinth.com/mod/Wnxd13zP) [12\.0\.0\.4] by Jaredlll08
 - [Collective](https://modrinth.com/mod/e0M1UDsY) [8\.3] by Rick South
 - [Configured](https://www.curseforge.com/projects/457570) [2\.2\.3] by MrCrayfish
+- [Construction Wand](https://modrinth.com/mod/bV2crgLh) [1\.20\.1\-2\.11] by ThetaDev
 - [CookingForBlockheads](https://modrinth.com/mod/vJnhuDde) [16\.0\.13] by BlayTheNinth
 - [Corn Delight](https://modrinth.com/mod/uxLAKWU8) [1\.0\.3\-1\.20\.1] by MCMOD Modding Group
 - [CoroUtil](https://modrinth.com/mod/rLLJ1OZM) [1\.20\.1\-1\.3\.7] by Corosus
@@ -152,6 +153,7 @@
 - [Paladin's Furniture](https://modrinth.com/mod/SISz7Qd3) [1\.4\.2] by UnlikePaladin
 - [Patchful](https://www.curseforge.com/projects/1184910) [1\.0\.0] by Jake\_Evans, Gaz492, ErrorMikey, Desht\_08, UnRealDinnerbone
 - [Patchouli](https://modrinth.com/mod/nU0bVIaL) [1\.20\.1\-84\.1\-FORGE] by Vazkii
+- Payout [1\.0\.0] by RavenholmZombie
 - [Planets\+](https://modrinth.com/mod/NfrID7Y9) [0\.7\.5] by DeadbushCarrot: Owner/Dev
 - [Player Animator](https://modrinth.com/mod/gedNE4y2) [1\.0\.2\-rc1\+1\.20] by KosmX
 - [Point Blank](https://modrinth.com/mod/og4KPYmA) [1\.9\.6] by Victor Matskiv Jr, Victor Matskiv
