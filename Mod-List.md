@@ -2,208 +2,208 @@
 ## As of version 1.3.2
 
 ***
-- AI\-Improvements [0\.5\.2] by BuiltBrokenModding
-- Ad Astra [1\.15\.19] by Alex Nijjar
-- Ad Astra: Giselle Addon [6\.18] by gisellevonbingen
-- AlmostUnified [1\.20\.1\-0\.10\.1] by Almost Reliable
+- [AI\-Improvements](https://www.curseforge.com/minecraft/mc-mods/ai-improvements) [0\.5\.2] by BuiltBrokenModding
+- [Ad Astra](https://modrinth.com/mod/ad-astra) [1\.15\.19] by Alex Nijjar
+- [Ad Astra: Giselle Addon](https://www.curseforge.com/minecraft/mc-mods/ad-astra-giselle-addon) [6\.18] by gisellevonbingen
+- [AlmostUnified](https://modrinth.com/mod/sdaSaQEz) [1\.20\.1\-0\.10\.1] by Almost Reliable
 - Amendments [1\.20\-2\.2\.1] by MehVahdJukaar
-- Animal Feeding Trough [1\.1\.0\+1\.20\.1\-forge] by Slexom
-- Anvian's Lib [1\.2] by anvian
+- [Animal Feeding Trough](https://modrinth.com/mod/bRFWnJ87) [1\.1\.0\+1\.20\.1\-forge] by Slexom
+- [Anvian's Lib](https://modrinth.com/mod/anvians-lib) [1\.2] by anvian
 - Architectury [9\.2\.14] by shedaniel
-- Artifacts [9\.5\.16] by ochotonida
-- Athena [3\.1\.2] by ThatGravyBoat
-- Automobility [0\.4\.2\+1\.20\.1\-forge] by FoundationGames
+- [Artifacts](https://www.curseforge.com/minecraft/mc-mods/artifacts) [9\.5\.16] by ochotonida
+- [Athena](https://www.curseforge.com/minecraft/mc-mods/athena) [3\.1\.2] by ThatGravyBoat
+- [Automobility](https://modrinth.com/mod/rqIsPf9F) [0\.4\.2\+1\.20\.1\-forge] by FoundationGames
 - BaguetteLib [1\.1\.1] by Leclowndu93150
-- Balm [7\.3\.33] by BlayTheNinth
-- Better Animations Collection [8\.0\.0] by KodaichiZero, Fuzs
+- [Balm](https://mods.twelveiterations.com/) [7\.3\.33] by BlayTheNinth
+- [Better Animations Collection](https://github.com/Fuzss/betteranimationscollection) [8\.0\.0] by KodaichiZero, Fuzs
 - Better Ping Display [1\.1] by Quintinity
-- BetterF3 [7\.0\.2] by TreyRuffy and cominixo
-- Botarium [2\.3\.4] by CodexAdrian
-- Builtin Servers [2\.1\+1\.20] by D4rkness\_King
-- Cable Facades [1\.3\.2] by Leclowndu93150, Thepigcat76, SuperMartijn642, Heather White
-- Carry On [2\.1\.2\.7] by Tschipp, Purplicious\_Cow, cy4n
+- [BetterF3](https://modrinth.com/mod/betterf3) [7\.0\.2] by TreyRuffy and cominixo
+- [Botarium](https://modrinth.com/mod/botarium) [2\.3\.4] by CodexAdrian
+- [Builtin Servers](https://github.com/lucaargolo/builtin-servers) [2\.1\+1\.20] by D4rkness\_King
+- [Cable Facades](https://modrinth.com/mod/twipgzWx) [1\.3\.2] by Leclowndu93150, Thepigcat76, SuperMartijn642, Heather White
+- [Carry On](https://tschipp.ch) [2\.1\.2\.7] by Tschipp, Purplicious\_Cow, cy4n
 - Carry On \+ Valkyrien Skies Compat [1\.0\.0] by copygirl
-- Chipped [3\.0\.7] by Alex Nijjar, Grimbop, Kekie6, ThatGravyBoat
-- Clockwork: Create x Valkyrien Skies [1\.20\.1\-0\.1\.16\-forge\-b3b22e39fe]
-- Cloth Config v10 API [11\.1\.136] by shedaniel
-- Clumps [12\.0\.0\.4] by Jaredlll08
-- Collective [8\.3] by Rick South
-- Configured [2\.2\.3] by MrCrayfish
-- Construction Wand [1\.20\.1\-2\.11] by ThetaDev
-- CookingForBlockheads [16\.0\.14] by BlayTheNinth
+- [Chipped](https://modrinth.com/mod/BAscRYKm) [3\.0\.7] by Alex Nijjar, Grimbop, Kekie6, ThatGravyBoat
+- [Clockwork: Create x Valkyrien Skies](https://modrinth.com/mod/84USeAvk) [1\.20\.1\-0\.1\.16\-forge\-b3b22e39fe]
+- [Cloth Config v10 API](https://www.curseforge.com/minecraft/mc-mods/cloth-config-forge/) [11\.1\.136] by shedaniel
+- [Clumps](https://www.curseforge.com/minecraft/mc-mods/clumps) [12\.0\.0\.4] by Jaredlll08
+- [Collective](https://serilum.com/mod/collective) [8\.3] by Rick South
+- [Configured](https://mrcrayfish.com/mods?id=configured) [2\.2\.3] by MrCrayfish
+- [Construction Wand](https://github.com/Theta-Dev/ConstructionWand) [1\.20\.1\-2\.11] by ThetaDev
+- [CookingForBlockheads](https://mods.twelveiterations.com/mc/cookingforblockheads) [16\.0\.14] by BlayTheNinth
 - CoroUtil [1\.20\.1\-1\.3\.7] by Corosus
-- Corpse [1\.20\.1\-1\.0\.23] by Max Henkel
-- CraftTweaker [14\.0\.59] by Jaredlll08, Kindlich, StanHebben and TheSilkMiner
-- Create [0\.5\.1\.j] by simibubi
+- [Corpse](https://www.curseforge.com/minecraft/mc-mods/corpse) [1\.20\.1\-1\.0\.23] by Max Henkel
+- [CraftTweaker](https://minecraft.curseforge.com/projects/crafttweaker) [14\.0\.59] by Jaredlll08, Kindlich, StanHebben and TheSilkMiner
+- [Create](https://modrinth.com/mod/LNytGWDc) [0\.5\.1\.j] by simibubi
 - Create : Encased [1\.20\.1\-1\.6\.2] by iglee42
-- Create Bitterballen [0\.0\.80] by Pyzpre, VoidMage
+- [Create Bitterballen](https://github.com/pyzpre/Create-Bicycles-Bitterballen) [0\.0\.80] by Pyzpre, VoidMage
 - Create Cafe [1\.2\.4\-1\.20\.1] by 1mphuls3
-- Create Confectionery [1\.1\.0] by Furti\_Two
-- Create Crafts & Additions [1\.20\.1\-1\.2\.3] by MRH0
+- [Create Confectionery](https://www.curseforge.com/minecraft/mc-mods/create-confectionery) [1\.1\.0] by Furti\_Two
+- [Create Crafts & Additions](https://github.com/mrh0/createaddition) [1\.20\.1\-1\.2\.3] by MRH0
 - Create Deco [2\.0\.1\-1\.20\.1\-forge] by Kayla, Talrey
 - Create Enchantment Industry [1\.2\.9\.c] by MarbleGateKeeper & LimonBlaze
 - Create Goggles [0\.5\.5\.g] by Robocraft999
-- Create Ore Excavation [1\.4\.3] by tom5454
-- Create Sifter [1\.20\.1\-1\.8\.1\.e\-22]
+- [Create Ore Excavation](https://www.curseforge.com/minecraft/mc-mods/create-ore-excavation) [1\.4\.3] by tom5454
+- [Create Sifter](https://www.curseforge.com/minecraft/mc-mods/create-sifting) [1\.20\.1\-1\.8\.1\.e\-22]
 - Create Slice & Dice [3\.2\.1] by possible\_triangle
-- Create Ultimine [1\.1\.1] by ChAoS\-UnItY
+- [Create Ultimine](https://modrinth.com/mod/vUE54e5E) [1\.1\.1] by ChAoS\-UnItY
 - Create Utilities [0\.3\.0\+1\.20\.1] by Duquee\_
 - Create cobblestone [1\.4\.3\+forge\-1\.20\.1\-87] by MrStickyPiston
 - Create: Bells & Whistles [0\.4\.3\-1\.20\.x] by Alexander Weimer
 - Create: Central Kitchen [1\.3\.12] by LimonBlaze, MarbleGate and Etherwood
-- Create: Connected [0\.9\.4\-mc1\.20\.1] by Lysine
-- Create: Copycats\+ [1\.20\.1\-1\.2\.6] by Lysine, Bennyboy1695, Redcat\_XVIII
+- [Create: Connected](https://github.com/hlysine/create_connected) [0\.9\.4\-mc1\.20\.1] by Lysine
+- [Create: Copycats\+](https://github.com/copycats-plus/copycats) [1\.20\.1\-1\.2\.6] by Lysine, Bennyboy1695, Redcat\_XVIII
 - Create: Design n' Decor [0\.3\.0] by DrMangoTea, Milky, Luna, Pepa, Spydnel
 - Create: Dreams & Desires [0\.2c\.PREBETA] by LopyLuna
-- Create: Food [1\.1\.9\-forge] by average\_anime
+- [Create: Food](https://github.com/AverageAnime/create-food) [1\.1\.9\-forge] by average\_anime
 - Create: Framed [1\.4\.1] by DakotaPride
-- Create: Garnished [1\.7\.2\+1\.20\.1] by DakotaPride
-- Create: Interactive [1\.1\.1\-beta\.4\_1\.20\.1\-forge]
-- Create: Interiors [0\.5\.3\+forge\-mc1\.20\.1] by sudolev
-- Create: New Age [1\.1\.2] by Antarctic Gardens
-- Create: Propulsion [0\.2\.1] by Sergey Feduk
+- [Create: Garnished](https://modrinth.com/mod/create-garnished) [1\.7\.2\+1\.20\.1] by DakotaPride
+- [Create: Interactive](https://modrinth.com/mod/MyfCcqiE) [1\.1\.1\-beta\.4\_1\.20\.1\-forge]
+- [Create: Interiors](https://sudolev.github.io/CreateInteriorsMod/) [0\.5\.3\+forge\-mc1\.20\.1] by sudolev
+- [Create: New Age](http://antarcticgardens.org/) [1\.1\.2] by Antarctic Gardens
+- [Create: Propulsion](https://modrinth.com/mod/fmudhH0S) [0\.2\.1] by Sergey Feduk
 - Create: Sound of Steam [0\.5] by FinchyMcFinch
 - Create: Steam 'n' Rails [1\.6\.3\+forge\-mc1\.20\.1] by The Railways Team
 - Create: The Factory Must Grow [0\.8\.0b] by DrMangoTea, Pepa, Milky, Luna
 - Create: Trimmed [1\.0\.0] by TorNato
-- Create: Tweaked Controllers [1\.20\.1\-1\.2\.4] by getItemFromBlock
-- Create: Vintage Improvements [1\.20\.1\-0\.1\.3\.4] by Negodya1
-- CreateArmory [0\.5] by dcchill
-- CreateSweetsAndTreets [1\.0\.0] by Bl4zer
+- [Create: Tweaked Controllers](https://github.com/getItemFromBlock/Create-Tweaked-Controllers) [1\.20\.1\-1\.2\.4] by getItemFromBlock
+- [Create: Vintage Improvements](https://github.com/Negodya1/Create-Vintage-Improvements) [1\.20\.1\-0\.1\.3\.4] by Negodya1
+- [CreateArmory](https://discord.gg/Exw2ZKwW) [0\.5] by dcchill
+- [CreateSweetsAndTreets](https://mcreator.net) [1\.0\.0] by Bl4zer
 - CreateTweaker [4\.0\.15] by Jaredlll08
-- CreativeCore [2\.12\.32] by CreativeMD
-- Cucumber Library [7\.0\.15] by BlakeBr0
+- [CreativeCore](https://modrinth.com/mod/OsZiaDHq) [2\.12\.32] by CreativeMD
+- [Cucumber Library](https://blakesmods.com/cucumber) [7\.0\.15] by BlakeBr0
 - Cultural Delights [0\.16\.5] by Developer: Baisylia \| Porting: OnesAndZer0s \| Art: Baisylia, Raspmary, Bagels
 - CulturalCreators [1\.0] by Flomik
 - Cupboard utilities [1\.20\.1\-2\.7] by Someaddon
-- Curios API [5\.14\.1\+1\.20\.1] by C4
-- Default Options [18\.0\.3] by BlayTheNinth
-- Delivery\! [1\.0\.0\-1\.20\.1] by BigTylis
-- Diagonal Fences [8\.1\.5] by Fuzs, XFactHD
-- Diagonal Walls [8\.0\.4] by Fuzs, XFactHD
-- Diagonal Windows [8\.1\.5] by Fuzs, XFactHD
-- Dramatic Doors [1\.20\.1\-3\.2\.9\_1] by FizzWare
-- Drippy Loading Screen [3\.0\.12] by Keksuccino
-- Echo Chest [8\.0\.0] by Fuzs
-- Embeddium [0\.3\.31\+mc1\.20\.1] by embeddedt
-- Embeddium Extra [0\.5\.4\.4\+mc1\.20\.1\-build\.131] by dima\_dencep, FlashyReese
+- [Curios API](https://www.curseforge.com/minecraft/mc-mods/curios) [5\.14\.1\+1\.20\.1] by C4
+- [Default Options](https://mods.twelveiterations.com/mc/defaultoptions) [18\.0\.3] by BlayTheNinth
+- [Delivery\!](https://www.curseforge.com/projects/1162065) [1\.0\.0\-1\.20\.1] by BigTylis
+- [Diagonal Fences](https://modrinth.com/mod/IKARgflD) [8\.1\.5] by Fuzs, XFactHD
+- [Diagonal Walls](https://modrinth.com/mod/FQgc8dib) [8\.0\.4] by Fuzs, XFactHD
+- [Diagonal Windows](https://modrinth.com/mod/oOi0CKes) [8\.1\.5] by Fuzs, XFactHD
+- [Dramatic Doors](https://www.curseforge.com/minecraft/mc-mods/dramatic-doors) [1\.20\.1\-3\.2\.9\_1] by FizzWare
+- [Drippy Loading Screen](https://modrinth.com/mod/v3CYg2V9) [3\.0\.12] by Keksuccino
+- [Echo Chest](https://modrinth.com/mod/m3pkVbY8) [8\.0\.0] by Fuzs
+- [Embeddium](https://modrinth.com/mod/sk9rgfiA) [0\.3\.31\+mc1\.20\.1] by embeddedt
+- [Embeddium Extra](https://modrinth.com/mod/oY2B1pjg) [0\.5\.4\.4\+mc1\.20\.1\-build\.131] by dima\_dencep, FlashyReese
 - Emojiful [4\.2\.0] by HRZN
-- Emotecraft [2\.2\.7\-b\.build\.50] by KosmX
+- [Emotecraft](https://modrinth.com/mod/pZ2wrerK) [2\.2\.7\-b\.build\.50] by KosmX
 - End's Delight [1\.0\.1] by FoggyHillside
-- Expanding Technologies [1\.0\.2] by curryducker, Lars\_Mans
+- [Expanding Technologies](https://teamdiopside.nl/expandingtechnologies) [1\.0\.2] by curryducker, Lars\_Mans
 - Exposure [1\.7\.16] by mortuusars
 - Extended Cogwheels [2\.1\.1\-1\.20\.1\-0\.5\.1\.f\-forge] by Rabbitminers
 - ExtraSoundsNext [1\.4] by Arbor, stashymane
 - FTB Chunks [2001\.3\.6] by FTB Team
-- FTB Essentials [2001\.2\.3] by FTB Team
-- FTB Library [2001\.2\.10] by FTB Team
+- [FTB Essentials](https://www.curseforge.com/projects/410811) [2001\.2\.3] by FTB Team
+- [FTB Library](https://www.curseforge.com/projects/404465) [2001\.2\.10] by FTB Team
 - FTB Teams [2001\.3\.1] by FTB Team
 - FTB Ultimine [2001\.1\.7] by FTB Team
-- FancyMenu [3\.7\.0] by Keksuccino
-- Farmer's Delight [1\.20\.1\-1\.2\.9] by vectorwing
-- Fast IP Ping [1\.0\.7] by Fallen\_Breath
+- [FancyMenu](https://modrinth.com/mod/Wq5SjeWM) [3\.7\.0] by Keksuccino
+- [Farmer's Delight](https://github.com/vectorwing/FarmersDelight) [1\.20\.1\-1\.2\.9] by vectorwing
+- [Fast IP Ping](https://github.com/Fallen-Breath/fast-ip-ping) [1\.0\.7] by Fallen\_Breath
 - Fast Suite [5\.1\.0] by Shadows\_of\_Fire
 - Ferrite Core [6\.0\.1] by malte0811
-- Festive Delight [1\.3\.0] by To0pa
-- Framework [0\.7\.15] by MrCrayfish
+- [Festive Delight](https://discord.gg/k3fGJwJqzu) [1\.3\.0] by To0pa
+- [Framework](https://mrcrayfish.com/mods?id=framework) [0\.7\.15] by MrCrayfish
 - Fruits Delight [1\.1\.1] by lcy0x1
-- Full Brightness Toggle [4\.3] by Rick South
-- GeckoLib 4 [4\.8\.2] by Gecko, Eliot, AzureDoom, DerToaster, Tslat, Witixin
-- Guard Villagers [1\.20\.1\-1\.6\.11] by TallestEgg, HadeZ/SadNya69 for the textures\.
+- [Full Brightness Toggle](https://serilum.com/mod/full-brightness-toggle) [4\.3] by Rick South
+- [GeckoLib 4](http://geckolib.com/) [4\.8\.2] by Gecko, Eliot, AzureDoom, DerToaster, Tslat, Witixin
+- [Guard Villagers](https://www.curseforge.com/minecraft/mc-mods/guard-villagers) [1\.20\.1\-1\.6\.11] by TallestEgg, HadeZ/SadNya69 for the textures\.
 - ImmersiveUI [0\.3\.0] by OctoStudios
-- Infinity Buttons [1\.20\.1\-4\.0\.7] by LarsMans
-- Iron Furnaces [4\.1\.6] by Qelifern \(pizzaatime\), XenoMustache
-- Iron Jetpacks [7\.0\.9] by BlakeBr0
-- Jade [11\.13\.2\+forge] by Snownee
-- Jade Addons [5\.3\.1\+forge] by Snownee
-- Jade\-VS [1\.2\.2] by zyxkad
-- JamLib [1\.3\.5\+1\.20\.1] by Jamalam
-- Just Enough Items [15\.20\.0\.118] by mezz
+- [Infinity Buttons](https://teamdiopside.nl/projects/infinitybuttons) [1\.20\.1\-4\.0\.7] by LarsMans
+- [Iron Furnaces](https://modrinth.com/mod/yPlaLxD1) [4\.1\.6] by Qelifern \(pizzaatime\), XenoMustache
+- [Iron Jetpacks](https://blakesmods.com/iron-jetpacks) [7\.0\.9] by BlakeBr0
+- [Jade](https://modrinth.com/mod/nvQzSEkH) [11\.13\.2\+forge] by Snownee
+- [Jade Addons](https://www.curseforge.com/minecraft/mc-mods/jade-addons) [5\.3\.1\+forge] by Snownee
+- [Jade\-VS](https://github.com/LiterMC/Jade-VS) [1\.2\.2] by zyxkad
+- [JamLib](https://github.com/JamCoreModding/jamlib) [1\.3\.5\+1\.20\.1] by Jamalam
+- [Just Enough Items](https://modrinth.com/mod/u6dRKJwZ) [15\.20\.0\.118] by mezz
 - Konkrete [1\.8\.0] by Keksuccino
 - Lexiconfig [1\.4\.18\-1] by CodinGlitch
-- Lightman's Currency [1\.20\.1\-2\.3\.0\.0b] by Lightman314
-- Lightman's Currency Tech [1\.20\.1\-0\.2\.2\.6] by Lightman314
-- Log Begone [1\.0\.8] by AzureDoomC, Bravarly
-- Lootr [0\.7\.35\.92] by Noobanidus
-- Macaw's Doors [1\.1\.2] by Sketch Macaw & Sketch Peachy
-- Macaw's Furniture [3\.4\.0] by Sketch Macaw
-- Macaw's Holidays [1\.1\.1] by Sketch Macaw & Peachy Macaw
-- Macaw's Paintings [1\.0\.5] by Art made by Peachy, coded by Sketch Macaw
-- Macaw's Stairs and Balconies [1\.0\.1] by Sketch Macaw & Sketch Peachy
-- Macaw's Windows [2\.4\.1] by Sketch Macaw & Peachy Macaw
-- Magnum Torch [8\.0\.2] by Fuzs
+- [Lightman's Currency](https://modrinth.com/mod/wvMc8AJt) [1\.20\.1\-2\.3\.0\.0b] by Lightman314
+- [Lightman's Currency Tech](https://modrinth.com/mod/US8EsYXT) [1\.20\.1\-0\.2\.2\.6] by Lightman314
+- [Log Begone](https://modrinth.com/mod/9ON3zv6e) [1\.0\.8] by AzureDoomC, Bravarly
+- [Lootr](https://minecraft.curseforge.com/projects/lootr) [0\.7\.35\.92] by Noobanidus
+- [Macaw's Doors](https://modrinth.com/mod/kNxa8z3e) [1\.1\.2] by Sketch Macaw & Sketch Peachy
+- [Macaw's Furniture](https://modrinth.com/mod/dtWC90iB) [3\.4\.0] by Sketch Macaw
+- [Macaw's Holidays](https://modrinth.com/mod/rH20L2Lp) [1\.1\.1] by Sketch Macaw & Peachy Macaw
+- [Macaw's Paintings](https://modrinth.com/mod/okE6QVAY) [1\.0\.5] by Art made by Peachy, coded by Sketch Macaw
+- [Macaw's Stairs and Balconies](https://modrinth.com/mod/iP3wH1ha) [1\.0\.1] by Sketch Macaw & Sketch Peachy
+- [Macaw's Windows](https://www.curseforge.com/minecraft/mc-mods/macaws-windows) [2\.4\.1] by Sketch Macaw & Peachy Macaw
+- [Magnum Torch](https://modrinth.com/mod/jorDmSKv) [8\.0\.2] by Fuzs
 - Melody [1\.0\.2] by Keksuccino
-- Memory Leak Fix [1\.1\.5] by FX \- PR0CESS
+- [Memory Leak Fix](https://modrinth.com/mod/NRjRiSSD) [1\.1\.5] by FX \- PR0CESS
 - Miner's Delight [1\.20\.1\-1\.2\.3] by Sammy;
-- ModernFix [5\.25\.1\+mc1\.20\.1] by embeddedt
+- [ModernFix](https://modrinth.com/mod/nmDcB62a) [5\.25\.1\+mc1\.20\.1] by embeddedt
 - Moonlight Library [1\.20\-2\.16\.13] by MehVahdJukaar
-- MoreBeeInfo [1\.4] by anvian
-- Mouse Tweaks [2\.25\.1] by Ivan Molodetskikh \(YaLTeR\)
-- MrCrayfish's Furniture Mod: Refurbished [1\.0\.20] by MrCrayfish
+- [MoreBeeInfo](https://modrinth.com/mod/morebeeinfo) [1\.4] by anvian
+- [Mouse Tweaks](https://modrinth.com/mod/aC3cM3Vq) [2\.25\.1] by Ivan Molodetskikh \(YaLTeR\)
+- [MrCrayfish's Furniture Mod: Refurbished](https://www.curseforge.com/projects/897116) [1\.0\.20] by MrCrayfish
 - MyServerIsCompatible [1\.0] by focamacho
 - Mysterious Mountain Lib [1\.5\.26\-1\.20\.1] by Syameimaru Zheng
 - Necronomicon [1\.6\.0] by ElocinDev
-- Nether's Delight [1\.20\.1\-4\.0] by Umpaz, SoyTutta
-- Noisium [2\.3\.0\+mc1\.20\-1\.20\.1] by Steveplays28
-- Not Enough Crashes [4\.4\.9\+1\.20\.1] by Fudge
-- NotEnoughAnimations [1\.10\.6] by tr7zw
+- [Nether's Delight](https://github.com/Umpaz/NethersDelight) [1\.20\.1\-4\.0] by Umpaz, SoyTutta
+- [Noisium](https://modrinth.com/mod/KuNKN7d2) [2\.3\.0\+mc1\.20\-1\.20\.1] by Steveplays28
+- [Not Enough Crashes](https://modrinth.com/mod/yM94ont6) [4\.4\.9\+1\.20\.1] by Fudge
+- [NotEnoughAnimations](https://modrinth.com/mod/MPCX6s5C) [1\.10\.6] by tr7zw
 - OctoLib [0\.5\.0\.1] by OctoStudios
 - Pack Gate [1\.0\.0] by RavenholmZombie
-- Particle Rain [4\.0\.0\-beta\.3\+1\.20\.1\-forge] by PigCart
+- [Particle Rain](https://modrinth.com/mod/nrikgvxm) [4\.0\.0\-beta\.3\+1\.20\.1\-forge] by PigCart
 - Patchful [1\.0\.0] by Jake\_Evans, Gaz492, ErrorMikey, Desht\_08, UnRealDinnerbone
 - Patchouli [1\.20\.1\-84\.1\-FORGE] by Vazkii
 - Payout [1\.0\.0] by RavenholmZombie
 - Pizza Delight [1\.0\.1\-1\.20\.1] by Aidan\_T
 - Placebo [8\.6\.3] by Shadows\_of\_Fire
 - Player Animator [1\.0\.2\-rc1\+1\.20] by KosmX
-- Point Blank [1\.9\.6] by Victor Matskiv Jr, Victor Matskiv
-- PointBlank: Recipe gunpacks [0\.7\.1] by Samiker
+- [Point Blank](https://modrinth.com/mod/og4KPYmA) [1\.9\.6] by Victor Matskiv Jr, Victor Matskiv
+- [PointBlank: Recipe gunpacks](https://modrinth.com/mod/dnFDmCeB) [0\.7\.1] by Samiker
 - PolyLib [2000\.0\.3\-build\.143] by CreeperHost
-- Polymorph [0\.49\.10\+1\.20\.1] by Illusive Soulworks
-- Powah [5\.0\.11] by owmii,Technici4n
-- Puzzles Lib [8\.1\.33] by Fuzs
+- [Polymorph](https://modrinth.com/mod/tagwiZkJ) [0\.49\.10\+1\.20\.1] by Illusive Soulworks
+- [Powah](https://modrinth.com/mod/KZO4S4DO) [5\.0\.11] by owmii,Technici4n
+- [Puzzles Lib](https://github.com/Fuzss/puzzleslib) [8\.1\.33] by Fuzs
 - RSInfinityBooster [1\.20\.1\-1\.0\+41]
 - RZ's Additions [1\.0\.2] by RavenholmZombie
-- Refined Cooking [4\.0\.0] by ItsSebastrn
+- [Refined Cooking](https://modrinth.com/mod/AOuwe9He) [4\.0\.0] by ItsSebastrn
 - Refined Polymorphism [0\.1\.1\-1\.20\.1] by 90
-- Refined Storage [1\.12\.4] by Refined Mods
-- Refined Storage Addons [0\.10\.0] by Refined Mods
+- [Refined Storage](https://www.curseforge.com/projects/243076) [1\.12\.4] by Refined Mods
+- [Refined Storage Addons](https://refinedmods.com/refined-storage-addons) [0\.10\.0] by Refined Mods
 - Resourceful Lib [2\.1\.29] by ThatGravyBoat, Epic\_Oreo
 - Resourcefulconfig [2\.1\.3]
 - Ritchie's Projectile Library [2\.1\.0] by rbasamoyai
-- Rustic Delight [1\.4\.1] by PhantomWing
+- [Rustic Delight](https://github.com/PhantomWing/RusticDelight) [1\.4\.1] by PhantomWing
 - Sebastrn Lib [4\.0\.0] by ItsSebastrn
-- SecurityCraft [1\.10\.1] by Geforce132, bl4ckscor3, Redstone\_Dubstep
+- [SecurityCraft](https://modrinth.com/mod/v8jzRtAt) [1\.10\.1] by Geforce132, bl4ckscor3, Redstone\_Dubstep
 - Simple Radio [3\.4\.6] by CodinGlitch
-- Simple Voice Chat [1\.20\.1\-2\.6\.6] by Max Henkel
-- Smooth Boot \(Reloaded\) [0\.0\.4] by AbdElAziz
-- Sodium Dynamic Lights [1\.0\.9] by toni, LambdAurora
-- Sodium Extras [1\.0\.6] by toni
-- Sodium Options API [1\.0\.10] by toni
-- Some Assembly Required [1\.20\.1\-4\.2\.0] by ochotonida
-- Sophisticated Backpacks [3\.24\.9\.1396] by P3pp3rF1y, Ridanisaurus
-- Sophisticated Core [1\.2\.106\.1235] by P3pp3rF1y
+- [Simple Voice Chat](https://modrinth.com/mod/9eGKb6K1) [1\.20\.1\-2\.6\.6] by Max Henkel
+- [Smooth Boot \(Reloaded\)](https://modrinth.com/mod/z53V2L4P) [0\.0\.4] by AbdElAziz
+- [Sodium Dynamic Lights](https://modrinth.com/mod/PxQSWIcD) [1\.0\.9] by toni, LambdAurora
+- [Sodium Extras](https://modrinth.com/mod/vqqx0QiE) [1\.0\.6] by toni
+- [Sodium Options API](https://modrinth.com/mod/Es5v4eyq) [1\.0\.10] by toni
+- [Some Assembly Required](https://www.curseforge.com/minecraft/mc-mods/some-assembly-required) [1\.20\.1\-4\.2\.0] by ochotonida
+- [Sophisticated Backpacks](https://modrinth.com/mod/TyCTlI4b) [3\.24\.9\.1396] by P3pp3rF1y, Ridanisaurus
+- [Sophisticated Core](https://modrinth.com/mod/nmoqTijg) [1\.2\.106\.1235] by P3pp3rF1y
 - StartupTone [1\.0] by KSmc\_brigade
-- Storage Drawers [12\.14\.3] by Texelsaur
-- Straw Statues [8\.0\.3] by Fuzs
-- SuperMartijn642's Config Library [1\.1\.8] by SuperMartijn642
-- SuperMartijn642's Core Lib [1\.1\.18] by SuperMartijn642
-- Supplementaries [1\.20\-3\.1\.18] by MehVahdJukaar, Plantkillable
-- Timm [1\.0\.0\-Forge] by CrawKatt, Pardys
-- TrafficCraft [1\.20\.1\-1\.1\.3] by MrJulsen
-- Trash Cans [1\.0\.18b] by SuperMartijn642
-- VS Eureka Mod [1\.5\.1\-beta\.3]
-- Valkyrien Skies 2 [2\.3\.0\-beta\.10]
-- Visuality: Reforged [2\.0\.2] by LimonBlaze
-- WaterFrames [2\.1\.22] by SrRapero720
-- WaterMedia [2\.1\.36] by SrRapero720, Goedix
-- WaterVision [0\.1\.0\-alpha] by SrRapero720
+- [Storage Drawers](https://www.curseforge.com/projects/223852) [12\.14\.3] by Texelsaur
+- [Straw Statues](https://modrinth.com/mod/2fltysAl) [8\.0\.3] by Fuzs
+- [SuperMartijn642's Config Library](https://www.curseforge.com/minecraft/mc-mods/supermartijn642s-config-lib) [1\.1\.8] by SuperMartijn642
+- [SuperMartijn642's Core Lib](https://www.curseforge.com/minecraft/mc-mods/supermartijn642s-core-lib) [1\.1\.18] by SuperMartijn642
+- [Supplementaries](https://modrinth.com/mod/fFEIiSDQ) [1\.20\-3\.1\.18] by MehVahdJukaar, Plantkillable
+- [Timm](https://modrinth.com/mod/EgBj3Bnf) [1\.0\.0\-Forge] by CrawKatt, Pardys
+- [TrafficCraft](https://modrinth.com/mod/Y1PXWvWn) [1\.20\.1\-1\.1\.3] by MrJulsen
+- [Trash Cans](https://modrinth.com/mod/4QrnfueM) [1\.0\.18b] by SuperMartijn642
+- [VS Eureka Mod](https://modrinth.com/mod/EO8aSHxh) [1\.5\.1\-beta\.3]
+- [Valkyrien Skies 2](https://modrinth.com/mod/V5ujR2yw) [2\.3\.0\-beta\.10]
+- [Visuality: Reforged](https://modrinth.com/mod/z13R7Et1) [2\.0\.2] by LimonBlaze
+- [WaterFrames](https://modrinth.com/mod/eBzFuVTM) [2\.1\.22] by SrRapero720
+- [WaterMedia](https://modrinth.com/mod/G922NeHS) [2\.1\.36] by SrRapero720, Goedix
+- [WaterVision](https://modrinth.com/mod/dGGbEGoV) [0\.1\.0\-alpha] by SrRapero720
 - What Are They Up To [1\.20\.1\-1\.2\.3] by Corosus
-- WorldEdit [7\.2\.15\+6463\-5ca4dff] by EngineHub
-- WorldEditCUI [1\.20\+01] by lahwran, yetanotherx, Mumfrey, TomyLobo, mikroskeem, Zbx1425
-- XL Packets [1\.18\.2\-2\.1] by Tfarecnim
-- YetAnotherConfigLib [3\.6\.6\+1\.20\.1\-forge] by isXander
+- [WorldEdit](https://www.curseforge.com/projects/225608) [7\.2\.15\+6463\-5ca4dff] by EngineHub
+- [WorldEditCUI](https://github.com/EngineHub/WorldEditCUI) [1\.20\+01] by lahwran, yetanotherx, Mumfrey, TomyLobo, mikroskeem, Zbx1425
+- [XL Packets](https://www.curseforge.com/projects/391640) [1\.18\.2\-2\.1] by Tfarecnim
+- [YetAnotherConfigLib](https://modrinth.com/mod/1eAoo2KR) [3\.6\.6\+1\.20\.1\-forge] by isXander
 - \[Let's Do\] Vinery [1\.4\.41] by Jason13Official, Satisfy
 - corpsecurioscompat [3\.1\.2]
-- create: things and misc [1\.0\.0] by To0pa, Unusual Squad, MCreator
+- [create: things and misc](https://discord.gg/k3fGJwJqzu) [1\.0\.0] by To0pa, Unusual Squad, MCreator
 - kotlinforforge\-4\.11\.0\-all
